@@ -221,3 +221,9 @@ const form = useForm<LoginForm>({
 ## License
 
 MIT © [Daksh Singh Dhami](https://github.com/DakshSinghDhami)
+
+---
+
+## Changelog
+
+- **0.1.0** — Initial release: `useForm` hook, Zod integration, field-level validators, nested field support, dirty/touched/submitting states.
