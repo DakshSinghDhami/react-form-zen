@@ -1,0 +1,53 @@
+{
+  "name": "react-form-zen",
+  "version": "0.1.0",
+  "description": "A lightweight form validation library for React with Zod integration",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "src"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts --clean",
+    "dev": "tsup src/index.ts --format cjs,esm --dts --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "react",
+    "form",
+    "validation",
+    "zod",
+    "typescript",
+    "hooks"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=16.8.0",
+    "zod": "^3.0.0"
+  },
+  "devDependencies": {
+    "@testing-library/react": "^14.0.0",
+    "@testing-library/jest-dom": "^6.0.0",
+    "@types/react": "^18.2.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.3.0",
+    "vitest": "^1.0.0",
+    "zod": "^3.22.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DakshSinghDhami/react-form-zen.git"
+  },
+  "bugs": {
+    "url": "https://github.com/DakshSinghDhami/react-form-zen/issues"
+  },
+  "homepage": "https://github.com/DakshSinghDhami/react-form-zen#readme",
+  "author": "Daksh Singh Dhami"
+}
